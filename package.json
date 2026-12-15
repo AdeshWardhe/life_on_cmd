@@ -1,0 +1,25 @@
+{
+  "name": "@adesh_wardhe/adesh",
+  "version": "1.0.1",
+  "description": "Interactive CLI portfolio & space rocket mini-game by Adesh Wardhe",
+  "main": "index.js",
+  "bin": {
+    "adesh": "index.js",
+    "hi-adesh": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "portfolio",
+    "cli",
+    "resume",
+    "adesh",
+    "adesh-wardhe",
+    "cloud-engineer"
+  ],
+  "author": "Adesh Wardhe",
+  "license": "MIT",
+  "type": "commonjs"
+}
